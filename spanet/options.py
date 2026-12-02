@@ -291,6 +291,11 @@ class Options(Namespace):
         # Whether or not to print additional information during training and log extra metrics.
         self.verbose_output: bool = True
 
+        # Label of the model in the legends of the plots (efficiencies, ROC curves, training metrics)
+        # made by the HH4b_SPANet plotting tools. Not used by the network itself.
+        # Leave empty to derive the label from the name of the options file.
+        self.plot_label: str = ""
+
         # Misc parameters used by sherpa to delegate GPUs and output directories.
         # These should not be set manually.
         self.usable_gpus: str = ''

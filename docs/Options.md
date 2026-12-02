@@ -61,3 +61,13 @@ input, and requires retraining to have any benefit. See the
 configuration syntax and a migration checklist, and
 [Exclusive Input Collections](ExclusiveInputCollections.md) for how the constraint
 is implemented in the network and what it changes about the learning problem.
+
+### `plot_label`
+Default `""`. Label of the model in the legends of the performance plots --
+efficiency plots, ROC curves and training metrics -- made by the
+[HH4b_SPANet](https://github.com/matteomalucchi/HH4b_SPANet) plotting tools,
+e.g. `"plot_label": "SPANet VBF (JetTotal)"`.
+
+The option is optional and has no effect on training or prediction: it is only
+stored with the other options. When it is empty or missing, the label is derived
+from the name of the options file as before.
